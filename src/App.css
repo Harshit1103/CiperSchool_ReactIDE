@@ -1,0 +1,149 @@
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.file-explorer {
+  width: 220px;
+  background-color: #1e1e1e;
+  color: white;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.file-explorer .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.file-explorer button {
+  background: #333;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 4px 6px;
+  margin-left: 4px;
+}
+
+.file-explorer button:hover {
+  background: #444;
+}
+
+.file-explorer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.file-explorer li {
+  padding: 6px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.file-explorer li.active {
+  background-color: #333;
+}
+
+.editor-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #121212;
+}
+
+.tabs {
+  display: flex;
+  background-color: #2a2a2a;
+  border-bottom: 1px solid #444;
+  height: 32px;
+  align-items: center;
+}
+
+.tab {
+  padding: 6px 12px;
+  color: #ccc;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-right: 1px solid #444;
+}
+
+.tab.active {
+  background-color: #1e1e1e;
+  color: white;
+  border-bottom: 2px solid #61dafb;
+}
+
+.tab button {
+  background: none;
+  border: none;
+  color: #aaa;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.tab button:hover {
+  color: #ff5f5f;
+}
+/* Ensure full height layout */
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Make editor fill available space */
+.editor-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #121212;
+}
+
+/* Make Sandpack layout take full space */
+.sandpack {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.sandpack-layout {
+  flex: 1;
+}
+
+.sp-preview {
+  flex: 1;
+  min-height: 0;
+}
+
+/* Make Sandpack fill height */
+.sandpack-layout {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+}
+
+.sp-wrapper, .sp-layout {
+  height: 100%;
+}
+
+.sp-preview {
+  flex: 1;
+  height: 100%;
+}
+
+.editor-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #121212;
+  border-left: 1px solid #333;
+}
